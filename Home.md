@@ -14,10 +14,10 @@ Welcome to the DSclub-documents wiki!
 * Black Friday Dataset
 * Loan Prediction Dataset
 
-1. 1. Decision Trees
-1. 1. Logistic Regression
-1. 1. Naive Bayes
-1. 1. Linear Regression
+1. Decision Trees
+1. Logistic Regression
+1. Naive Bayes
+1. Linear Regression
 
 ### Week TRES:
 * Wine quality Dataset
