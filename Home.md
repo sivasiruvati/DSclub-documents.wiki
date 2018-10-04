@@ -1,8 +1,8 @@
 Welcome to the DSclub-documents wiki!
-DS club course:
+# DS club course:
 
-Agenda for 8 weeks
-Week UNO:
+## Agenda for 8 weeks
+### Week UNO:
 IRIS dataset problem
 Boston housing dataset
 
@@ -10,7 +10,7 @@ BASICS OF PYTHON
 SCIKIT/SCIPY/PYPY/NUMPY/ PANDAS
 BASICS OF PROBABILITY/STATISTICS
 
-Week DOS:
+### Week DOS:
 Black Friday Dataset
 Loan Prediction Dataset
 
@@ -19,7 +19,7 @@ Logistic Regression
 Naive Bayes
 Linear Regression
 
-Week TRES:
+### Week TRES:
 Wine quality Dataset
 Black Friday Dataset
 
@@ -30,7 +30,7 @@ Classification and Regression Trees
 Learning Vector Quantization
 Support Vector Machines
 
-Week cuatro:
+### Week cuatro:
 Human activity recognition Dataset
 Text mining Dataset
 
@@ -40,7 +40,7 @@ Manhattan distance problem
 Least Squares and Polynomial Fitting
 Constrained Linear Regression
 
-Week cinco:
+### Week cinco:
 Million song dataset
 Census Income dataset
 
@@ -50,7 +50,7 @@ Trust me you will discover more interesting concepts!
 Dimensional Reduction Algorithms
 Gradient Boosting Algorithms
 
-Week seis:
+### Week seis:
 Movie lens Dataset
 Twitter Classification Dataset
 
@@ -59,7 +59,7 @@ Stepwise Regression
 Multivariate Adaptive Regression Splines
 CHAID
 
-Week siete:
+### Week siete:
 Chicago crime Dataset
 ImageNet Dataset
 
@@ -68,7 +68,7 @@ Locally estimated scatterplot splines
 Ridge Regression
 Hidden Markov Models
 
-Week OCHO  - Competition week:
+### Week OCHO  - Competition week:
 You will be given a dataset, to find a solution to the given problem. 6 HOURS
 QUIZ – 2 HOURS, awesome goodies up for grab.
 
