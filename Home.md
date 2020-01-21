@@ -70,5 +70,5 @@ Welcome to the DSclub-documents wiki!
 
 ### Week OCHO  - Competition week:
 * You will be given a dataset, to find a solution to the given problem. 6 HOURS
-* QUIZ – 2 HOURS, awesome goodies up for grab.
+
 
